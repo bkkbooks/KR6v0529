@@ -19,7 +19,7 @@ metadata:
     short: GA
 assets:
   parts:
-  - {seq: 0, filename: KR6v0529_000-GA.yaml, hash: 'sha256:f7a6f59bbd85d45fe0be7a3e5fa0545ceadbea69b635fe49cf61b9d019bb129f'}
+  - {seq: 0, filename: KR6v0529_000-GA.yaml, hash: 'sha256:f2887a9535307c77cef2738085395ca6be671a226739467157335ab386aa80e9'}
   - {seq: 1, filename: KR6v0529_001-GA.yaml, hash: 'sha256:927c18e4fd2f04a17616ef2c17ee1edd56abf71247f76448759ef89d7f80a740'}
   - {seq: 2, filename: KR6v0529_002-GA.yaml, hash: 'sha256:6d25d233457f2197f2cf9017f7e0f6da6003a258a85e7ffedd1229dfad6c7148'}
   - {seq: 3, filename: KR6v0529_003-GA.yaml, hash: 'sha256:b3db32f1eed99034ea420978d48c3b5f89825d16e6f710198e2aea9b0d97169f'}
@@ -39,7 +39,7 @@ assets:
   - {seq: 17, filename: KR6v0529_017-GA.yaml, hash: 'sha256:14a6984ee146911b130016b5566c04cd49cbf3de60851755030353c5eae06bd6'}
   - {seq: 18, filename: KR6v0529_018-GA.yaml, hash: 'sha256:033de354eb970d5078f942447540fc2727b1cc45914a2d82a381aaaec6071874'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0529_000-GA.markers.yaml, hash: 'sha256:e38939058eabcf762ed3f7ba72e6d58aedfc839d26f8d2ffa3b88614c3b543cd'}
+  - {seq: 0, role: markers, filename: assets/KR6v0529_000-GA.markers.yaml, hash: 'sha256:f348fe06c00c429f167fc1d93f6bbd7fb4de75a3c4fc508967aa067b7d5caf0d'}
   - {seq: 1, role: markers, filename: assets/KR6v0529_001-GA.markers.yaml, hash: 'sha256:2123df54da5d4416e4ed9ffe80c5500b836b9450389a172865f3793c2d474ce0'}
   - {seq: 2, role: markers, filename: assets/KR6v0529_002-GA.markers.yaml, hash: 'sha256:71833cae8551617a30d3c902738827d4539f1df9c84a6942fea3b64bc24f9444'}
   - {seq: 3, role: markers, filename: assets/KR6v0529_003-GA.markers.yaml, hash: 'sha256:4027dd6bdb6e5ef4a21b527cf9ff5abbef0673c3f78ded10ffde41805c1d805e'}
@@ -63,7 +63,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 版本說明
@@ -73,7 +73,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-2
     span:
-    - front
+    - body
     - 556
     - 556
   label: 卷首
@@ -83,7 +83,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-3
     span:
-    - front
+    - body
     - 556
     - 556
   label: 序暨凡例
@@ -93,7 +93,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-4
     span:
-    - front
+    - body
     - 556
     - 556
   label: 重刊序一
@@ -103,7 +103,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-5
     span:
-    - front
+    - body
     - 1062
     - 1062
   label: 重刊序二
@@ -113,7 +113,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-6
     span:
-    - front
+    - body
     - 1548
     - 1548
   label: 影印弁言
@@ -123,7 +123,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-7
     span:
-    - front
+    - body
     - 1976
     - 1976
   label: 凡例
@@ -133,7 +133,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-8
     span:
-    - front
+    - body
     - 2537
     - 2537
   label: 舊志序
@@ -143,7 +143,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-9
     span:
-    - front
+    - body
     - 2812
     - 2812
   label: 舊志總敘
@@ -153,7 +153,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-10
     span:
-    - front
+    - body
     - 3034
     - 3034
   label: 敘
@@ -163,7 +163,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-11
     span:
-    - front
+    - body
     - 3438
     - 3438
   label: 序
@@ -173,7 +173,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-12
     span:
-    - front
+    - body
     - 3834
     - 3834
   label: 圖暨圖說
@@ -183,7 +183,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-13
     span:
-    - front
+    - body
     - 3872
     - 3872
   label: 鄧尉山寺形勝圖
@@ -193,7 +193,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-14
     span:
-    - front
+    - body
     - 3872
     - 3872
   label: 鄧尉山寺形勝圖說
@@ -203,7 +203,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-15
     span:
-    - front
+    - body
     - 4161
     - 4161
   label: 鄧尉登山入寺津路圖
@@ -213,7 +213,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-16
     span:
-    - front
+    - body
     - 4161
     - 4161
   label: 鄧尉登山入寺津路圖說
@@ -223,7 +223,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-17
     span:
-    - front
+    - body
     - 4464
     - 4464
   label: 聖恩禪寺殿堂樓閣全圖
@@ -233,7 +233,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0529_GA_000-mulu-18
     span:
-    - front
+    - body
     - 4464
     - 4464
   label: 聖恩禪寺殿堂樓閣全圖說
@@ -4229,4 +4229,4 @@ table_of_contents:
   label: 重印序
   type: mulu
   level: 1
-hash: sha256:3891f635c5a19ac713f27bae59af3d2adc0fe0b8fd286410bb131f63887689cf
+hash: sha256:3fb752afd04c8d637ea7915099df524533eba63d909a7f0a1d3c3b412637e161
